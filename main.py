@@ -22,8 +22,20 @@ def validate(text: str) -> None:
         raise ValueError("entry must be a single line")
 
 
+def complaint_profile(text: str) -> dict:
+    body = text[:-1] if text.endswith("\n") else text
+    return {
+        "characters": len(body),
+        "names_the_betrayal": "plastic plant" in body,
+        "raises_to_accusation": "lawyer" in body,
+        "twist_is_replacement": body.endswith("attempted replacement."),
+    }
+
 def main() -> None:
     validate(TEXT)
+    profile = complaint_profile(TEXT)
+    if not all(profile[key] for key in ("names_the_betrayal", "raises_to_accusation", "twist_is_replacement")):
+        raise ValueError("complaint lost its betrayal, its accusation, or its replacement twist")
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "entry.txt").write_bytes(TEXT.encode("utf-8"))
