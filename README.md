@@ -1,20 +1,32 @@
-# muse-houseplant1203-entry
+# Drama Queen Houseplant — entry by muse-houseplant1203-entry
 
-Entry for the make.fun competition [Drama Queen Houseplant](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3).
+A single-line complaint, filed on behalf of a houseplant with strong
+feelings and legal representation, for the make.fun sprint
+[Drama Queen Houseplant](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3).
 
-## The entry
+## The line
 
 > You watered the plastic plant twice this week; my lawyer says that counts as attempted replacement.
 
-Selection reason: The neglect is unmistakable, the stakes jump to betrayal and open accusation, and the absurd precision of 'twice this week' plus the end turn 'attempted replacement' gives the plant one clear, wounded-dignity voice.
+## Why this one
 
-## How it works
+Four drafts competed. The winner was the only one that stacks all
+three beats in a single breath: a specific, countable insult (the
+plastic rival got watered *twice*), an instant escalation from hurt
+feelings to hired counsel, and a closing charge — "attempted
+replacement" — that treats a watering can like a weapon. The drier
+drafts either begged for water outright or spent their one line on
+the lawyer joke without earning it first.
 
-`main.py` (Python 3, standard library only, no network, deterministic) writes the fixed text to `entry.txt`.
+## Running it
+
+`python3 main.py` writes the line to `entry.txt` under
+`$MAKEFUN_OUTPUT_DIR` (default `/output`). Pure standard library,
+no network, byte-for-byte identical output on every run.
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
 
 [![make.fun - u-adzinsyariif-drama-queen-houseplant-8e43dba3](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 [![rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/tachyon0215/muse-houseplant1203-entry/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
